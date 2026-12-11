@@ -1,0 +1,16 @@
+.navbar { display: flex; justify-content: space-between; align-items: center; padding: 0.75rem 1.25rem; border-bottom: 1px solid #ddd; }
+.navbar-brand { font-weight: 700; text-decoration: none; color: inherit; }
+.navbar-links { display: flex; gap: 1rem; align-items: center; }
+.navbar-links a.active { font-weight: 700; }
+.badge { display: inline-block; min-width: 1.4em; padding: 0 0.4em; border-radius: 999px; background: #1f4e79; color: #fff; text-align: center; font-size: 0.8em; }
+
+.form-card { display: flex; flex-direction: column; gap: 0.5rem; max-width: 24rem; margin: 2rem auto; padding: 0 1rem; }
+.form-card input, .form-card select { padding: 0.5rem; font: inherit; }
+.form-card button, .actions button, .reading-list button { padding: 0.5rem 0.9rem; font: inherit; cursor: pointer; }
+.form-error { color: #b00020; }
+.form-success { color: #1b6e3c; }
+
+.page { max-width: 40rem; margin: 2rem auto; padding: 0 1rem; }
+.reading-list { list-style: none; padding: 0; }
+.reading-list li { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: 0.5rem 0; border-bottom: 1px solid #eee; }
+.actions { display: flex; gap: 0.75rem; margin-top: 1rem; }
